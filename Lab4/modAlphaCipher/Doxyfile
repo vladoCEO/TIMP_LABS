@@ -1,0 +1,17 @@
+# Конфигурация doxygen (изменены только нужные параметры, остальные - по умолчанию)
+DOXYFILE_ENCODING      = UTF-8
+PROJECT_NAME           = "Шифр Гронсфельда (русский алфавит)"
+PROJECT_NUMBER         = 1.0
+OUTPUT_DIRECTORY       =
+OUTPUT_LANGUAGE        = Russian
+EXTRACT_ALL            = NO
+EXTRACT_PRIVATE        = YES
+INPUT                  = modAlphaCipher.h modAlphaCipher.cpp
+INPUT_ENCODING         = UTF-8
+FILE_PATTERNS          = *.h *.cpp
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = YES
+LATEX_OUTPUT           = latex
+HAVE_DOT               = YES
+CLASS_DIAGRAMS         = YES
